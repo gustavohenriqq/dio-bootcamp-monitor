@@ -232,7 +232,7 @@
     "company": "",
     "url": "https://www.dio.me/bootcamp/accenture-python-analise-automacao-de-dados",
     "first_seen_at": "2026-08-03T11:58:30.831425-03:00",
-    "last_checked_at": "2026-12-23T14:39:46.156022-03:00",
+    "last_checked_at": "2026-12-24T14:29:00.703139-03:00",
     "classification": "BAIXA",
     "score": 8,
     "evidences": [
@@ -244,12 +244,12 @@
     "catalog_summary": "Python, Inteligência Artificial (IA), Git, GitHub, Banco de Dados, SQL, Machine Learning",
     "status": "TRACK_LPS",
     "launch_info": "2027-05-11",
-    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 11/05/2027 (139 dias restantes).",
+    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 11/05/2027 (138 dias restantes).",
     "relevant_excerpt_hash": "9ce648a486e4",
     "previous_classification": "EXPIRADA",
     "update_notification_hashes": [],
     "enrollment_status": "ABERTO",
-    "days_left": 139
+    "days_left": 138
   },
   {
     "stable_id": "heineken-inteligencia-artificial-aplicada-vendas",
@@ -5802,7 +5802,7 @@
     "company": "",
     "url": "https://www.dio.me/bootcamp/bradesco-agentes-de-ia-do-zero-a-pratica",
     "first_seen_at": "2026-10-08T14:37:54.429377-03:00",
-    "last_checked_at": "2026-12-23T14:39:42.759958-03:00",
+    "last_checked_at": "2026-12-24T14:28:57.204660-03:00",
     "classification": "BAIXA",
     "score": 8,
     "evidences": [
@@ -5814,12 +5814,12 @@
     "catalog_summary": "AI Agents, SQL, Python, CrewAI, Lovable",
     "status": "TRACK_LPS",
     "launch_info": "2027-01-08",
-    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 08/01/2027 (16 dias restantes).",
+    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 08/01/2027 (15 dias restantes).",
     "relevant_excerpt_hash": "9ce648a486e4",
     "previous_classification": "",
     "update_notification_hashes": [],
     "enrollment_status": "ABERTO",
-    "days_left": 16
+    "days_left": 15
   },
   {
     "stable_id": "dxc-ia-do-zero-ao-primeiro-agente",
@@ -5902,7 +5902,7 @@
     "company": "",
     "url": "https://www.dio.me/bootcamp/aws-ciberseguranca",
     "first_seen_at": "2026-11-16T17:42:53.853251-03:00",
-    "last_checked_at": "2026-12-23T14:39:38.897805-03:00",
+    "last_checked_at": "2026-12-24T14:28:53.733590-03:00",
     "classification": "BAIXA",
     "score": 8,
     "evidences": [
@@ -5914,12 +5914,12 @@
     "catalog_summary": "Segurança da Informação, AWS, Linux, AI Agents, Inteligência Artificial (IA)",
     "status": "TRACK_LPS",
     "launch_info": "2027-01-08",
-    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 08/01/2027 (16 dias restantes).",
+    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 08/01/2027 (15 dias restantes).",
     "relevant_excerpt_hash": "9ce648a486e4",
     "previous_classification": "",
     "update_notification_hashes": [],
     "enrollment_status": "ABERTO",
-    "days_left": 16
+    "days_left": 15
   },
   {
     "stable_id": "afya-agentes-de-ia-para-desenvolvedores",
@@ -5927,7 +5927,7 @@
     "company": "",
     "url": "https://www.dio.me/bootcamp/afya-agentes-de-ia-para-desenvolvedores",
     "first_seen_at": "2026-12-07T21:07:29.815572-03:00",
-    "last_checked_at": "2026-12-23T14:39:35.425158-03:00",
+    "last_checked_at": "2026-12-24T14:28:50.360401-03:00",
     "classification": "BAIXA",
     "score": 8,
     "evidences": [
@@ -5939,12 +5939,12 @@
     "catalog_summary": "Agentes de IA, Inteligência Artificial (IA), IA Generativa, Engenharia de Prompt, Modelos de Linguagem (LLMs)",
     "status": "TRACK_LPS",
     "launch_info": "2027-02-01",
-    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 01/02/2027 (40 dias restantes).",
+    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 01/02/2027 (39 dias restantes).",
     "relevant_excerpt_hash": "9ce648a486e4",
     "previous_classification": "",
     "update_notification_hashes": [],
     "enrollment_status": "ABERTO",
-    "days_left": 40
+    "days_left": 39
   },
   {
     "stable_id": "grupo-silvio-santos-excel-para-o-dia-a-dia",
@@ -5952,7 +5952,7 @@
     "company": "",
     "url": "https://www.dio.me/bootcamp/grupo-silvio-santos-excel-para-o-dia-a-dia",
     "first_seen_at": "2026-12-15T05:05:47.384481-03:00",
-    "last_checked_at": "2026-12-23T14:39:32.005709-03:00",
+    "last_checked_at": "2026-12-24T14:28:46.877790-03:00",
     "classification": "BAIXA",
     "score": 8,
     "evidences": [
@@ -5964,12 +5964,12 @@
     "catalog_summary": "Excel, Inteligência Artificial (IA), Microsoft Copilot, Claude Code, Dashboard",
     "status": "TRACK_LPS",
     "launch_info": "2027-02-22",
-    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 22/02/2027 (61 dias restantes).",
+    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 22/02/2027 (60 dias restantes).",
     "relevant_excerpt_hash": "9ce648a486e4",
     "previous_classification": "",
     "update_notification_hashes": [],
     "enrollment_status": "ABERTO",
-    "days_left": 61
+    "days_left": 60
   },
   {
     "stable_id": "ci-t-jornada-genai",
@@ -5977,7 +5977,7 @@
     "company": "",
     "url": "https://www.dio.me/bootcamp/ci-t-jornada-genai",
     "first_seen_at": "2026-12-17T13:59:24.472170-03:00",
-    "last_checked_at": "2026-12-23T14:39:28.616449-03:00",
+    "last_checked_at": "2026-12-24T14:28:43.456220-03:00",
     "classification": "BAIXA",
     "score": 8,
     "evidences": [
@@ -5989,11 +5989,11 @@
     "catalog_summary": "Agentes de IA, Inteligência Artificial (IA), Spec-Driven Development, Engenharia de Prompt",
     "status": "TRACK_LPS",
     "launch_info": "2027-01-19",
-    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 19/01/2027 (27 dias restantes).",
+    "observation": "Menções vagas de oportunidade sem processo concreto identificado. Inscrições abertas até 19/01/2027 (26 dias restantes).",
     "relevant_excerpt_hash": "9ce648a486e4",
     "previous_classification": "",
     "update_notification_hashes": [],
     "enrollment_status": "ABERTO",
-    "days_left": 27
+    "days_left": 26
   }
 ]
